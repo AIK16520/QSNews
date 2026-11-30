@@ -1,11 +1,11 @@
 # Weekly Summary Report
-**Period:** 2026-11-16 to 2026-11-23
-**Generated:** 2026-11-23 20:56
+**Period:** 2026-11-23 to 2026-11-30
+**Generated:** 2026-11-30 22:04
 
 ---
 
 ## Overview
-- **Total Articles Fetched:** 122
+- **Total Articles Fetched:** 73
 - **Pending Review:** 0
 - **Reviewed:** 0
 - **Included:** 0
@@ -14,56 +14,55 @@
 ## Articles by Category
 
 ## Articles by Industry
-- General AI: 122
+- General AI: 73
 
 ## Top Sources
-- TechCrunch AI: 65
-- Wired AI: 23
-- Simon Willison: 14
-- MIT Tech Review: 4
-- Ars Technica AI: 4
-- IEEE Spectrum: 4
+- TechCrunch AI: 30
+- Simon Willison: 16
+- TheSequence: 9
+- Wired AI: 8
 - The Rundown AI: 4
-- Anthropic: 2
-- Eugene Yan: 1
-- Last Week in AI: 1
+- IEEE Spectrum: 3
+- MIT Tech Review: 1
+- Ars Technica AI: 1
+- AI Snake Oil: 1
 
 ## Recent Highlights
 
-### Banks Have Had It Up to Here With Your AI Agent
-*Wired AI - 2026-11-22*
+### Rocket, an Indian rival to Lovable and Replit, is shutting down
+*TechCrunch AI - 2026-11-29*
 
-Banks Have Had It Up to Here With Your AI Agent
+Rocket, an Indian rival to Lovable and Replit, is shutting down
 
-[Read more](https://www.wired.com/story/banks-are-cracking-down-on-ai-agents/)
+[Read more](https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/)
 
-### Muru
-*Simon Willison - 2026-11-21*
+### Anthropic denies that Claude is ‘trained to sabotage work’
+*TechCrunch AI - 2026-11-28*
 
-Muru
+Anthropic denies that Claude is ‘trained to sabotage work’
 
-[Read more](https://simonwillison.net/2026/Nov/21/muru/)
+[Read more](https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/)
 
-### Signal restricts mobile screenshots as it confronts ‘existential threat’ of AI surveillance
-*TechCrunch AI - 2026-11-21*
+### OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’
+*TechCrunch AI - 2026-11-28*
 
-Signal restricts mobile screenshots as it confronts ‘existential threat’ of AI surveillance
+OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’
 
-[Read more](https://techcrunch.com/2026/11/21/signal-restricts-mobile-screenshots-as-it-confronts-existential-threat-of-ai-surveillance/)
+[Read more](https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/)
 
-### A tale of two Nvidias
-*TechCrunch AI - 2026-11-21*
+### Code-driven AI illustrations are more useful than images from dedicated image models
+*Simon Willison - 2026-11-28*
 
-A tale of two Nvidias
+Code-driven AI illustrations are more useful than images from dedicated image models
 
-[Read more](https://techcrunch.com/2026/11/21/a-tale-of-two-nvidias/)
+[Read more](https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/)
 
-### Here are the top AI agents that can live in your text messages
-*TechCrunch AI - 2026-11-21*
+### Poetry for Engineers: Prompt Engineering for Odysseus
+*IEEE Spectrum - 2026-11-28*
 
-Here are the top AI agents that can live in your text messages
+Poetry for Engineers: Prompt Engineering for Odysseus
 
-[Read more](https://techcrunch.com/2026/11/21/all-the-ai-agents-that-can-live-in-your-text-messages/)
+[Read more](https://spectrum.ieee.org/poetry-for-engineers-odysseus)
 
 ---
 
