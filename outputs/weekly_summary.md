@@ -1,11 +1,11 @@
 # Weekly Summary Report
-**Period:** 2026-11-23 to 2026-11-30
-**Generated:** 2026-11-30 22:04
+**Period:** 2026-11-30 to 2026-12-07
+**Generated:** 2026-12-07 22:35
 
 ---
 
 ## Overview
-- **Total Articles Fetched:** 73
+- **Total Articles Fetched:** 155
 - **Pending Review:** 0
 - **Reviewed:** 0
 - **Included:** 0
@@ -14,55 +14,56 @@
 ## Articles by Category
 
 ## Articles by Industry
-- General AI: 73
+- General AI: 155
 
 ## Top Sources
-- TechCrunch AI: 30
-- Simon Willison: 16
-- TheSequence: 9
-- Wired AI: 8
-- The Rundown AI: 4
+- TechCrunch AI: 60
+- Simon Willison: 22
+- Wired AI: 20
+- StrictlyVC: 20
+- MIT Tech Review: 10
+- Berkeley AI Research: 6
+- The Rundown AI: 5
+- TheSequence: 4
 - IEEE Spectrum: 3
-- MIT Tech Review: 1
-- Ars Technica AI: 1
-- AI Snake Oil: 1
+- Anthropic: 2
 
 ## Recent Highlights
 
-### Rocket, an Indian rival to Lovable and Replit, is shutting down
-*TechCrunch AI - 2026-11-29*
+### Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’
+*TechCrunch AI - 2026-12-06*
 
-Rocket, an Indian rival to Lovable and Replit, is shutting down
+Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’
 
-[Read more](https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/)
+[Read more](https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/)
 
-### Anthropic denies that Claude is ‘trained to sabotage work’
-*TechCrunch AI - 2026-11-28*
+### Tidal Is Building a Safe Haven From AI Music Slop
+*Wired AI - 2026-12-06*
 
-Anthropic denies that Claude is ‘trained to sabotage work’
+Tidal Is Building a Safe Haven From AI Music Slop
 
-[Read more](https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/)
+[Read more](https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/)
 
-### OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’
-*TechCrunch AI - 2026-11-28*
+### Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)
+*Simon Willison - 2026-12-05*
 
-OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’
+Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)
 
-[Read more](https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/)
+[Read more](https://simonwillison.net/2026/Dec/5/datasette-agent/)
 
-### Code-driven AI illustrations are more useful than images from dedicated image models
-*Simon Willison - 2026-11-28*
+### datasette-llm 0.2a0
+*Simon Willison - 2026-12-05*
 
-Code-driven AI illustrations are more useful than images from dedicated image models
+datasette-llm 0.2a0
 
-[Read more](https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/)
+[Read more](https://simonwillison.net/2026/Dec/5/datasette-llm/)
 
-### Poetry for Engineers: Prompt Engineering for Odysseus
-*IEEE Spectrum - 2026-11-28*
+### OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’
+*TechCrunch AI - 2026-12-05*
 
-Poetry for Engineers: Prompt Engineering for Odysseus
+OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’
 
-[Read more](https://spectrum.ieee.org/poetry-for-engineers-odysseus)
+[Read more](https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/)
 
 ---
 
