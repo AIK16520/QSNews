@@ -1,11 +1,11 @@
 # Weekly Summary Report
-**Period:** 2026-11-30 to 2026-12-07
-**Generated:** 2026-12-07 22:35
+**Period:** 2026-12-08 to 2026-12-15
+**Generated:** 2026-12-15 06:14
 
 ---
 
 ## Overview
-- **Total Articles Fetched:** 155
+- **Total Articles Fetched:** 119
 - **Pending Review:** 0
 - **Reviewed:** 0
 - **Included:** 0
@@ -14,56 +14,56 @@
 ## Articles by Category
 
 ## Articles by Industry
-- General AI: 155
+- General AI: 119
 
 ## Top Sources
-- TechCrunch AI: 60
-- Simon Willison: 22
-- Wired AI: 20
-- StrictlyVC: 20
-- MIT Tech Review: 10
-- Berkeley AI Research: 6
-- The Rundown AI: 5
-- TheSequence: 4
+- TechCrunch AI: 52
+- Simon Willison: 24
+- Wired AI: 16
+- TheSequence: 6
+- StrictlyVC: 5
+- The Rundown AI: 4
+- MIT Tech Review: 3
+- Ars Technica AI: 3
 - IEEE Spectrum: 3
-- Anthropic: 2
+- Anthropic: 1
 
 ## Recent Highlights
 
-### Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’
-*TechCrunch AI - 2026-12-06*
+### shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)
+*Simon Willison - 2026-12-13*
 
-Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’
+shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)
 
-[Read more](https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/)
+[Read more](https://simonwillison.net/2026/Dec/13/shot-scraper-video/)
 
-### Tidal Is Building a Safe Haven From AI Music Slop
-*Wired AI - 2026-12-06*
+### GPT-6.3 Astra is a beast at video creation and 3D modeling
+*Simon Willison - 2026-12-13*
 
-Tidal Is Building a Safe Haven From AI Music Slop
+GPT-6.3 Astra is a beast at video creation and 3D modeling
 
-[Read more](https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/)
+[Read more](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/)
 
-### Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)
-*Simon Willison - 2026-12-05*
+### In 2027, Apple could launch smart glasses and so many iPhones
+*TechCrunch AI - 2026-12-13*
 
-Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)
+In 2027, Apple could launch smart glasses and so many iPhones
 
-[Read more](https://simonwillison.net/2026/Dec/5/datasette-agent/)
+[Read more](https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/)
 
-### datasette-llm 0.2a0
-*Simon Willison - 2026-12-05*
+### Claude users’ biggest request is AI safety
+*TechCrunch AI - 2026-12-13*
 
-datasette-llm 0.2a0
+Claude users’ biggest request is AI safety
 
-[Read more](https://simonwillison.net/2026/Dec/5/datasette-llm/)
+[Read more](https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/)
 
-### OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’
-*TechCrunch AI - 2026-12-05*
+### There’s more to the AI viking slop that’s circulating the internet
+*TechCrunch AI - 2026-12-13*
 
-OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’
+There’s more to the AI viking slop that’s circulating the internet
 
-[Read more](https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/)
+[Read more](https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/)
 
 ---
 
