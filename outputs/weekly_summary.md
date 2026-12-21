@@ -1,11 +1,11 @@
 # Weekly Summary Report
-**Period:** 2026-12-08 to 2026-12-15
-**Generated:** 2026-12-15 06:14
+**Period:** 2026-12-14 to 2026-12-21
+**Generated:** 2026-12-21 18:41
 
 ---
 
 ## Overview
-- **Total Articles Fetched:** 119
+- **Total Articles Fetched:** 135
 - **Pending Review:** 0
 - **Reviewed:** 0
 - **Included:** 0
@@ -14,56 +14,56 @@
 ## Articles by Category
 
 ## Articles by Industry
-- General AI: 119
+- General AI: 135
 
 ## Top Sources
-- TechCrunch AI: 52
-- Simon Willison: 24
-- Wired AI: 16
-- TheSequence: 6
+- TechCrunch AI: 53
+- Simon Willison: 25
+- Wired AI: 21
+- MIT Tech Review: 7
+- IEEE Spectrum: 5
+- The Rundown AI: 5
 - StrictlyVC: 5
-- The Rundown AI: 4
-- MIT Tech Review: 3
-- Ars Technica AI: 3
-- IEEE Spectrum: 3
-- Anthropic: 1
+- Ars Technica AI: 4
+- Anthropic: 4
+- TheSequence: 3
 
 ## Recent Highlights
 
-### shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)
-*Simon Willison - 2026-12-13*
+### I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up
+*Wired AI - 2026-12-20*
 
-shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)
+I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up
 
-[Read more](https://simonwillison.net/2026/Dec/13/shot-scraper-video/)
+[Read more](https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/)
 
-### GPT-6.3 Astra is a beast at video creation and 3D modeling
-*Simon Willison - 2026-12-13*
+### How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)
+*Simon Willison - 2026-12-19*
 
-GPT-6.3 Astra is a beast at video creation and 3D modeling
+How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)
 
-[Read more](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/)
+[Read more](https://simonwillison.net/2026/Dec/19/datasette-io/)
 
-### In 2027, Apple could launch smart glasses and so many iPhones
-*TechCrunch AI - 2026-12-13*
+### Quoting Maciej Cegłowski
+*Simon Willison - 2026-12-19*
 
-In 2027, Apple could launch smart glasses and so many iPhones
+Quoting Maciej Cegłowski
 
-[Read more](https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/)
+[Read more](https://simonwillison.net/2026/Dec/19/maciej-ceglowski/)
 
-### Claude users’ biggest request is AI safety
-*TechCrunch AI - 2026-12-13*
+### FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’
+*TechCrunch AI - 2026-12-19*
 
-Claude users’ biggest request is AI safety
+FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’
 
-[Read more](https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/)
+[Read more](https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/)
 
-### There’s more to the AI viking slop that’s circulating the internet
-*TechCrunch AI - 2026-12-13*
+### Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?
+*TechCrunch AI - 2026-12-19*
 
-There’s more to the AI viking slop that’s circulating the internet
+Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?
 
-[Read more](https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/)
+[Read more](https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/)
 
 ---
 
