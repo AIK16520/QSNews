@@ -1,11 +1,11 @@
 # Weekly Summary Report
-**Period:** 2026-12-14 to 2026-12-21
-**Generated:** 2026-12-21 18:41
+**Period:** 2026-12-21 to 2026-12-28
+**Generated:** 2026-12-28 19:51
 
 ---
 
 ## Overview
-- **Total Articles Fetched:** 135
+- **Total Articles Fetched:** 61
 - **Pending Review:** 0
 - **Reviewed:** 0
 - **Included:** 0
@@ -14,56 +14,56 @@
 ## Articles by Category
 
 ## Articles by Industry
-- General AI: 135
+- General AI: 61
 
 ## Top Sources
-- TechCrunch AI: 53
-- Simon Willison: 25
-- Wired AI: 21
-- MIT Tech Review: 7
-- IEEE Spectrum: 5
-- The Rundown AI: 5
-- StrictlyVC: 5
-- Ars Technica AI: 4
-- Anthropic: 4
-- TheSequence: 3
+- TechCrunch AI: 19
+- Simon Willison: 18
+- Wired AI: 11
+- MIT Tech Review: 5
+- Ahead of AI: 2
+- IEEE Spectrum: 2
+- Berkeley AI Research: 1
+- One Useful Thing: 1
+- Anthropic: 1
+- Eugene Yan: 1
 
 ## Recent Highlights
 
-### I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up
-*Wired AI - 2026-12-20*
+### Publishing Git repos with a static site generator
+*Simon Willison - 2026-12-27*
 
-I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up
+Publishing Git repos with a static site generator
 
-[Read more](https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/)
+[Read more](https://simonwillison.net/2026/Dec/27/git-repos-static/)
 
-### How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)
-*Simon Willison - 2026-12-19*
+### Endings and Beginnings
+*Simon Willison - 2026-12-27*
 
-How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)
+Endings and Beginnings
 
-[Read more](https://simonwillison.net/2026/Dec/19/datasette-io/)
+[Read more](https://simonwillison.net/2026/Dec/27/endings-and-beginnings/)
 
-### Quoting Maciej Cegłowski
-*Simon Willison - 2026-12-19*
+### Vibe Printing Is the Future of Manufacturing
+*Wired AI - 2026-12-27*
 
-Quoting Maciej Cegłowski
+Vibe Printing Is the Future of Manufacturing
 
-[Read more](https://simonwillison.net/2026/Dec/19/maciej-ceglowski/)
+[Read more](https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/)
 
-### FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’
-*TechCrunch AI - 2026-12-19*
+### It’s Official. I’m a Widget Guy Now
+*Wired AI - 2026-12-27*
 
-FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’
+It’s Official. I’m a Widget Guy Now
 
-[Read more](https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/)
+[Read more](https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/)
 
-### Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?
-*TechCrunch AI - 2026-12-19*
+### You Can't Force People to Fix Things: An Interview with Colin Percival
+*Simon Willison - 2026-12-27*
 
-Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?
+You Can't Force People to Fix Things: An Interview with Colin Percival
 
-[Read more](https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/)
+[Read more](https://simonwillison.net/2026/Dec/27/hn-51072289/)
 
 ---
 
